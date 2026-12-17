@@ -1,1 +1,19 @@
 
+.container-input{
+    width: 300px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.container-data{
+    width: 500px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.data{
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+}
